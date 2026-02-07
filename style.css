@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #232526, #414345);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #c8a7c1;
+    padding: 30px;
+    width: 800px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.container h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="number"],
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #a487a4;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4e0464;
+}
+
+.options {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.options button {
+    padding: 8px 12px;
+    margin-right: 10px;
+    margin-bottom: 5px;
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.options button:hover {
+    background: #e0e0e0;
+}
+
+.options button.selected {
+    background: #713c6e;
+    color: white;
+}
+
+.output {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.output input {
+    flex: 1;
+    font-weight: bold;
+    text-align: center;
+    padding: 25px;
+    font-size: 24px;
+    width: auto;
+    height: 70px;
+    color: #333;
+    background: #f9f9f9;
+    border: 2px solid #ccc;
+}
+
+.output button {
+    padding: 10px 15px;
+    background: #764869;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.output button:hover {
+    background: #e89cda;
+}
+
+#strength {
+    margin-top: 15px;
+    font-weight: bold;
+}
